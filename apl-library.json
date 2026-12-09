@@ -1,20 +1,20 @@
 {
-  "name": "ibm_db_sa",
-  "package": "ibm_db_sa",
-  "version": "1.0.0",
-  "title": "مكتبة ibm_db_sa — مكتبة ibm_db_sa للغة APL للغة APL",
-  "description": "مكتبة ibm_db_sa للغة APL. كلمات عربية للغة APL تلف حزمة ibm_db_sa.",
-  "entry": "ibm_db_sa_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ibm_db_sa"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ibm_db_sa"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ibm_db_sa"
+ "name": "ibm_db_sa",
+ "package": "ibm_db_sa",
+ "version": "1.0.0",
+ "title": "مكتبة ibm_db_sa للغة APL",
+ "description": "مكتبة ibm_db_sa للغة APL. كلمات عربية للغة APL تلف حزمة ibm_db_sa.",
+ "entry": "ibm_db_sa_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ibm_db_sa"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ibm_db_sa"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ibm_db_sa"
 }
