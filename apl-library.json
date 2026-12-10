@@ -3,7 +3,7 @@
  "package": "ibm_db_sa",
  "version": "1.0.0",
  "title": "مكتبة ibm_db_sa للغة APL",
- "description": "مكتبة ibm_db_sa للغة APL. كلمات عربية للغة APL تلف حزمة ibm_db_sa.",
+ "description": "دعم قواعد IBM في SQLAlchemy بأسماء عربية: توليد جداول DB2 وقيودها.",
  "entry": "ibm_db_sa_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
